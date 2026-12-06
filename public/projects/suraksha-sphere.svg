@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+<title id="title">SurakshaSphere project illustration</title><desc id="desc">Abstract shield and connected safety network on a light blue technical grid.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff8ff"/><stop offset="1" stop-color="#dbeafe"/></linearGradient><linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0284c7"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#60a5fa" stroke-opacity=".18"/></pattern></defs>
+<rect width="800" height="450" rx="24" fill="url(#bg)"/><rect width="800" height="450" rx="24" fill="url(#grid)"/>
+<g fill="none" stroke="#0284c7" stroke-opacity=".45" stroke-width="3"><path d="M160 225 300 112 500 105 640 225 510 342 300 338Z"/><path d="M160 225 400 225 640 225M300 112 400 225 510 342M500 105 400 225 300 338"/></g>
+<g fill="#0ea5e9"><circle cx="160" cy="225" r="13"/><circle cx="300" cy="112" r="10"/><circle cx="500" cy="105" r="10"/><circle cx="640" cy="225" r="13"/><circle cx="510" cy="342" r="10"/><circle cx="300" cy="338" r="10"/></g>
+<path d="M400 105 510 148V230c0 75-47 119-110 153-63-34-110-78-110-153v-82Z" fill="url(#shield)" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<path d="m350 225 34 34 70-78" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="58" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" fill="#1e3a8a" opacity=".75">SAFETY • CONNECTIVITY • SUPPORT</text>
+<text x="48" y="405" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#1e3a8a">SURAKSHASPHERE</text>
+<text x="752" y="405" text-anchor="end" font-family="Arial,sans-serif" font-size="15" fill="#1e40af" opacity=".7">PROJECT ILLUSTRATION · NOT A UI SCREENSHOT</text></svg>
