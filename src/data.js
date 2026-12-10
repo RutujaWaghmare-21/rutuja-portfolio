@@ -166,7 +166,7 @@ export const projects = [
     stack: ['React', 'Flask', 'Supabase', 'IndexedDB', 'AI'],
     theme: 'indigo',
     image: '/projects/cognicare.webp',
-    github: '',
+    github: 'https://github.com/RutujaWaghmare-21/CogniCare',
     demo: ''
   },
   {
